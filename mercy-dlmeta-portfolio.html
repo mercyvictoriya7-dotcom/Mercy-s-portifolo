@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The student portfolio of Mercy Dlmeta.">
+  <title>Mercy Dlmeta | Student Portfolio</title>
+  <style>
+    :root {
+      --navy: #14213d;
+      --blue: #3157a4;
+      --sky: #eaf1ff;
+      --ink: #20283a;
+      --muted: #64708a;
+      --white: #ffffff;
+      --line: #e4e9f2;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: #f7f9fd;
+      line-height: 1.6;
+    }
+    header {
+      background: var(--navy);
+      color: var(--white);
+      padding: 22px 8%;
+    }
+    nav {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .brand { font-weight: 800; letter-spacing: .5px; font-size: 1.15rem; }
+    nav a {
+      color: #eaf1ff;
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: .95rem;
+    }
+    nav a:hover { color: #9fc0ff; }
+    main { max-width: 1100px; margin: auto; padding: 0 24px; }
+    .hero {
+      margin: 42px 0 28px;
+      padding: 64px 8%;
+      border-radius: 26px;
+      color: white;
+      background: linear-gradient(130deg, #14213d, #3157a4);
+      display: grid;
+      grid-template-columns: 1.5fr .8fr;
+      align-items: center;
+      gap: 28px;
+    }
+    .eyebrow {
+      color: #c6d8ff;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: .78rem;
+      font-weight: 700;
+    }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.7rem); line-height: 1.05; margin: 12px 0; }
+    .hero p { max-width: 590px; color: #e5ecff; font-size: 1.08rem; }
+    .hero-card {
+      border: 1px solid #ffffff55;
+      background: #ffffff14;
+      border-radius: 22px;
+      padding: 28px;
+      text-align: center;
+    }
+    .initials {
+      width: 125px; height: 125px; margin: 0 auto 15px;
+      border-radius: 50%; display: grid; place-items: center;
+      background: #eaf1ff; color: var(--navy);
+      font-size: 2.6rem; font-weight: 800;
+      border: 7px solid #ffffff35;
+    }
+    .hero-card strong { display: block; font-size: 1.15rem; }
+    .hero-card span { color: #d9e4ff; font-size: .92rem; }
+    .button {
+      display: inline-block; margin-top: 12px; padding: 12px 20px;
+      background: white; color: var(--navy); border-radius: 999px;
+      text-decoration: none; font-weight: 700;
+    }
+    section { padding: 34px 0; }
+    .section-heading { margin-bottom: 20px; }
+    .section-heading span {
+      color: var(--blue); text-transform: uppercase; letter-spacing: 1.8px;
+      font-size: .75rem; font-weight: 800;
+    }
+    h2 { color: var(--navy); font-size: 2rem; margin: 4px 0; }
+    .about, .card, .contact-box {
+      background: white; border: 1px solid var(--line);
+      border-radius: 18px; padding: 25px;
+      box-shadow: 0 8px 25px #14213d08;
+    }
+    .about p { margin: 0; color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card h3 { color: var(--navy); margin: 0 0 8px; }
+    .card p { color: var(--muted); margin: 0; font-size: .95rem; }
+    .tag {
+      display: inline-block; margin: 7px 5px 0 0; padding: 7px 12px;
+      border-radius: 999px; background: var(--sky); color: var(--blue);
+      font-size: .88rem; font-weight: 700;
+    }
+    .contact-box { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .contact-box p { color: var(--muted); margin: 5px 0 0; }
+    footer { text-align: center; padding: 28px 15px; color: var(--muted); font-size: .9rem; }
+    @media (max-width: 720px) {
+      nav { justify-content: center; }
+      nav a { margin: 0 8px; }
+      .hero { grid-template-columns: 1fr; padding: 42px 25px; text-align: center; }
+      .hero p { margin-left: auto; margin-right: auto; }
+      .grid { grid-template-columns: 1fr; }
+      .contact-box { display: block; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <div class="brand">MERCY DLMETA</div>
+      <div>
+        <a href="#about">About</a>
+        <a href="#interests">Interests</a>
+        <a href="#goals">Goals</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <div class="eyebrow">Welcome to my portfolio</div>
+        <h1>Hi, I'm<br>Mercy Dlmeta.</h1>
+        <p>I'm a Grade 11 student who enjoys learning, exploring new ideas, and building skills for the future. This is a little space to share my journey.</p>
+        <a class="button" href="#about">Discover my story</a>
+      </div>
+      <div class="hero-card">
+        <div class="initials" aria-label="MD initials">MD</div>
+        <strong>Mercy Dlmeta</strong>
+        <span>Grade 11 Student</span>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="section-heading">
+        <span>Get to know me</span>
+        <h2>About Me</h2>
+      </div>
+      <div class="about">
+        <p>My name is Mercy Dlmeta, and I am a Grade 11 student. I believe that every day is a chance to learn something useful and become better. I enjoy discovering new topics, taking on challenges, and working toward my dreams. This portfolio presents my interests, learning journey, and future goals.</p>
+      </div>
+    </section>
+
+    <section id="interests">
+      <div class="section-heading">
+        <span>What I enjoy</span>
+        <h2>My Interests</h2>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <h3>Learning</h3>
+          <p>Exploring new subjects, asking questions, and developing knowledge step by step.</p>
+        </article>
+        <article class="card">
+          <h3>Creativity</h3>
+          <p>Sharing ideas, thinking in different ways, and finding creative solutions to problems.</p>
+        </article>
+        <article class="card">
+          <h3>Technology</h3>
+          <p>Discovering how digital tools work and how technology can make a positive difference.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="goals">
+      <div class="section-heading">
+        <span>Looking ahead</span>
+        <h2>My Goals & Skills</h2>
+      </div>
+      <div class="about">
+        <p>I want to keep improving my knowledge, become more confident, and prepare for a successful future. I value curiosity, responsibility, teamwork, and perseverance.</p>
+        <div style="margin-top:15px">
+          <span class="tag">Communication</span>
+          <span class="tag">Teamwork</span>
+          <span class="tag">Problem-solving</span>
+          <span class="tag">Creativity</span>
+          <span class="tag">Time management</span>
+          <span class="tag">Continuous learning</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-heading">
+        <span>Say hello</span>
+        <h2>Contact</h2>
+      </div>
+      <div class="contact-box">
+        <div>
+          <h3 style="margin:0;color:#14213d">Let's connect!</h3>
+          <p>Thank you for visiting my student portfolio.</p>
+        </div>
+        <a class="button" style="background:#3157a4;color:white" href="mailto:">Email me</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Mercy Dlmeta · Student Portfolio</footer>
+</body>
+</html>
